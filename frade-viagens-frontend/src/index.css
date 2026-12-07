@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { min-height: 100dvh; }
+  body {
+    @apply bg-navy font-sans text-navy antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  input, button { font: inherit; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
